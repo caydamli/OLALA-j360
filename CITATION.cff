@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If j360 helped your work, you are welcome to cite this release."
+title: "j360: Local chat for Windows, based on Olala v1.0 mini 7A1B"
+type: software
+authors:
+  - name: "j360 contributors"
+version: "1.0.0"
+repository-code: "https://github.com/caydamli/OLALA-j360"
+url: "https://github.com/caydamli/OLALA-j360"
+license-url: "https://github.com/caydamli/OLALA-j360/blob/main/LICENSE"
+keywords:
+  - local inference
+  - Windows
+  - Olala

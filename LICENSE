@@ -1,0 +1,68 @@
+j360 Community License v1.0
+31 December 2026
+
+1. Scope
+
+This license covers the original j360 application, user interface,
+documentation, and the original contributions to the j360 model distribution
+only to the extent that their rightsholders can license them ("j360 Materials").
+It applies to the copies, portions and modifications of those materials
+distributed under this license.
+
+OVHai LLM's original Olala model and the included upstream components remain
+under their own terms, including Apache License 2.0. See NOTICE,
+LICENSE-Apache-2.0.txt and MODIFICATIONS.md. Nothing here restricts rights
+granted independently by those rightsholders, by the distribution platform
+under its own terms, or by applicable law. This license does not apply to
+independent implementations or to ideas and methods as such.
+
+2. Permissions
+
+Subject to sections 3 and 4, each rightsholder grants every recipient other
+than an Excluded Party a worldwide, royalty-free, nonexclusive copyright
+license to use, reproduce, modify, distribute, display, perform, sublicense
+and sell the j360 Materials, including as part of other products. Commercial,
+academic and personal use are permitted. These permissions apply for the
+duration of the licensed rights while the recipient complies with these
+terms. No obligation to release source code, publish research, notify the
+project or provide a public endorsement is imposed.
+
+3. Anthropic exclusion
+
+"Excluded Party" means Anthropic, PBC, an entity it directly or indirectly
+controls, or any person or entity acting on behalf of either, solely to the
+extent of that activity.
+
+No rights in the j360 Materials are granted under this license to an
+Excluded Party. This includes copying or using them for training, evaluating,
+improving or operating Claude or other systems on behalf of an Excluded Party.
+No recipient may grant an Excluded Party rights under this license, or
+exercise these permissions on behalf of an Excluded Party.
+
+An independent user is not excluded merely for using an Anthropic product.
+That user's license grants no rights to Anthropic. The rightsholders reserve
+the right to seek remedies available under applicable law for infringement
+of their rights.
+
+4. Redistribution
+
+If you distribute the j360 Materials or a modified version, keep this license
+and the applicable origin and attribution notices with the distributed copy.
+Clearly mark your own changes. Pass on the exclusion in section 3 for the
+j360 Materials. You may license your independent additions separately.
+Comply with the licenses of any upstream components you redistribute.
+
+A link in a public README, a citation in a paper, and a message to the
+maintainers are welcome and voluntary. No advertising or visible badge
+is required. This does not waive applicable redistribution notices.
+
+5. Limits
+
+This license grants no trademark rights or endorsement. To the fullest
+extent permitted by law, the j360 Materials are provided as is, without
+warranty of any kind, including merchantability, fitness for a particular
+purpose or non-infringement. To that same extent the rightsholders are
+not liable for damages arising from their use or distribution.
+
+This is a custom license with a recipient restriction. It is not the
+Apache License or an OSI-approved open source license.
